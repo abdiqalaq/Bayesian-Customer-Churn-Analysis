@@ -55,3 +55,39 @@ Customers with higher monthly charges have higher odds of churn, holding other s
 Customers who receive technical support have lower odds of churn than customers without technical support, holding other selected variables constant.
 
 These hypotheses will be evaluated using posterior probabilities and 95% credible intervals obtained from the Beta-Binomial model and Bayesian logistic regression.
+
+## 6. Bayesian Methodology
+
+### 6.1 Beta-Binomial Model
+
+The Beta-Binomial model will be used to estimate customer churn probabilities across different contract types.
+
+### 6.2 Prior Distribution
+
+A Beta(1,1) prior distribution will be adopted, representing a uniform initial belief about the probability of customer churn.
+
+### 6.3 Likelihood Function
+
+Customer churn is a binary outcome. Therefore, the number of customers who churn within each contract group will be modelled using a Binomial distribution.
+
+### 6.4 Posterior Distribution
+
+The posterior distribution is obtained by combining the prior distribution with the observed customer churn data.
+
+Posterior distribution:
+
+Beta(1 + k, 1 + n - k)
+
+Where n represents the total number of customers and k represents the number of customers who churned.
+
+The posterior mean is calculated as:
+
+(1 + k) / (2 + n)
+
+### 6.5 Bayesian Hypothesis Testing
+
+Posterior probabilities and 95% credible intervals will be used to evaluate differences in churn probabilities between contract groups.
+
+Monte Carlo simulation will be used to estimate the posterior probability that month-to-month contract customers have higher churn probabilities than two-year contract customers.
+
+The findings will be interpreted as statistical associations rather than causal relationships.
