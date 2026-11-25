@@ -33,3 +33,25 @@ To apply Bayesian statistical methods to analyse and predict customer churn usin
 ## 4. Research Question
 
 To what extent are contract type, customer tenure, monthly charges and technical support associated with customer churn, and how can Bayesian statistical methods quantify uncertainty in these relationships?
+
+## 5. Research Hypotheses
+
+The study investigates four directional hypotheses using Bayesian statistical methods.
+
+### H1: Contract Type
+
+Customers with month-to-month contracts have a higher probability of churn than customers with two-year contracts.
+
+### H2: Customer Tenure
+
+Customers with longer tenure have lower odds of churn, holding other selected variables constant.
+
+### H3: Monthly Charges
+
+Customers with higher monthly charges have higher odds of churn, holding other selected variables constant.
+
+### H4: Technical Support
+
+Customers who receive technical support have lower odds of churn than customers without technical support, holding other selected variables constant.
+
+These hypotheses will be evaluated using posterior probabilities and 95% credible intervals obtained from the Beta-Binomial model and Bayesian logistic regression.
