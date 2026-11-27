@@ -1,0 +1,4 @@
+Hypothesis,Description,Posterior_Probability,Probability_Pct,Decision
+H2,Longer tenure lowers churn odds,1.0,100.0,Supported
+H3,Higher monthly charges increase churn odds,1.0,100.0,Supported
+H4,Technical support lowers churn odds,1.0,100.0,Supported

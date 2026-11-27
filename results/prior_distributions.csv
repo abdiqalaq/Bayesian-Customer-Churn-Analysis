@@ -1,0 +1,8 @@
+Parameter,Prior_Mean,Prior_SD,Prior_Variance
+Intercept,-1.0,1.5,2.25
+tenure_std,0.0,1.0,1.0
+MonthlyCharges_std,0.0,1.0,1.0
+Contract_Month_to_month,0.0,1.0,1.0
+Contract_One_year,0.0,1.0,1.0
+TechSupport_Yes,0.0,1.0,1.0
+TechSupport_No_internet,0.0,1.0,1.0
