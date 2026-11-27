@@ -1,0 +1,10 @@
+Metric,Value
+Original rows,7043
+Original columns,21
+Duplicate rows removed,0
+Duplicate customer IDs,0
+Missing TotalCharges detected,11
+TotalCharges values filled,11
+Remaining missing values,0
+Final rows,7043
+Final columns,21

@@ -1,0 +1,22 @@
+Variable,Description,Data_Type,Unique_Values,Missing_Values,Role
+customerID,Unique customer identifier,str,7043,0,Identifier
+gender,Customer gender,str,2,0,Candidate Predictor
+SeniorCitizen,Senior citizen status,int64,2,0,Candidate Predictor
+Partner,Has a partner,str,2,0,Candidate Predictor
+Dependents,Has dependents,str,2,0,Candidate Predictor
+tenure,Months with the company,int64,73,0,Candidate Predictor
+PhoneService,Phone service subscription,str,2,0,Candidate Predictor
+MultipleLines,Multiple telephone lines,str,3,0,Candidate Predictor
+InternetService,Internet service type,str,3,0,Candidate Predictor
+OnlineSecurity,Online security subscription,str,3,0,Candidate Predictor
+OnlineBackup,Online backup subscription,str,3,0,Candidate Predictor
+DeviceProtection,Device protection subscription,str,3,0,Candidate Predictor
+TechSupport,Technical support subscription,str,3,0,Candidate Predictor
+StreamingTV,TV streaming subscription,str,3,0,Candidate Predictor
+StreamingMovies,Movie streaming subscription,str,3,0,Candidate Predictor
+Contract,Customer contract type,str,3,0,Candidate Predictor
+PaperlessBilling,Paperless billing status,str,2,0,Candidate Predictor
+PaymentMethod,Customer payment method,str,4,0,Candidate Predictor
+MonthlyCharges,Monthly subscription charges,float64,1585,0,Candidate Predictor
+TotalCharges,Total accumulated charges,float64,6531,0,Candidate Predictor
+Churn,"Customer churn: 1 = Yes, 0 = No",int64,2,0,Target
