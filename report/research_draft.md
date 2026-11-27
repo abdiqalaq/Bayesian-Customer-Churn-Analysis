@@ -91,3 +91,25 @@ Posterior probabilities and 95% credible intervals will be used to evaluate diff
 Monte Carlo simulation will be used to estimate the posterior probability that month-to-month contract customers have higher churn probabilities than two-year contract customers.
 
 The findings will be interpreted as statistical associations rather than causal relationships.
+
+## 7. Data Collection and Preprocessing
+
+### 7.1 Data Source
+
+The study uses the IBM Telco Customer Churn dataset, obtained from the official IBM GitHub repository. The dataset contains 7,043 customer records and 21 variables representing customer demographics, subscription services, billing information and churn status.
+
+### 7.2 Data Cleaning
+
+The initial data quality assessment identified no duplicate records or duplicate customer identifiers. However, converting TotalCharges from string to numeric format revealed 11 missing values.
+
+All 11 affected customers had zero tenure. Consequently, their missing TotalCharges values were replaced with zero, under the assumption that no accumulated charges had been recorded.
+
+The target variable, Churn, was converted into binary format, where 1 represents customers who churned and 0 represents customers who remained.
+
+Following preprocessing, the dataset retained all 7,043 records and 21 variables, with no remaining missing values.
+
+### 7.3 Customer Churn Distribution
+
+Of the 7,043 customers, 1,869 had churned, while 5,174 remained with the company. The observed overall churn rate was 26.54%.
+
+This distribution indicates class imbalance, which will be considered during model evaluation.
